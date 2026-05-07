@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TV Shows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./CSS/index.css" />
+</head>
+<body>
+
+  <!-- Search Bar -->
+  <nav class="topbar">
+    <span class="logo">📺 TVSHOWS</span>
+    <form class="search-form" id="search-form">
+      <input
+        class="search-input"
+        id="search-input"
+        type="search"
+        placeholder="Buscar serie..."
+        autocomplete="off"
+      />
+      <button class="search-btn" type="submit">→</button>
+    </form>
+  </nav>
+
+  <!-- Search Results Dropdown -->
+  <div class="search-results" id="search-results" hidden></div>
+
+  <!-- Main Content -->
+  <main class="main">
+    <div class="content" id="content" hidden>
+      <header></header>
+      <article class="episodes"></article>
+    </div>
+
+    <div class="landing" id="landing">
+      <div class="landing-inner">
+        <h1 class="landing-title">Descubre tu<br/><em>próxima serie</em></h1>
+        <p class="landing-sub">Busca cualquier serie y explora sus temporadas y episodios con sus valoraciones.</p>
+        <div class="featured-chips">
+          <button class="chip" data-id="82">Game of Thrones</button>
+          <button class="chip" data-id="169">Breaking Bad</button>
+          <button class="chip" data-id="179">The Wire</button>
+          <button class="chip" data-id="30770">Chernobyl</button>
+          <button class="chip" data-id="527">The Sopranos</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="loading" id="loading" hidden>
+      <div class="spinner"></div>
+      <p>Cargando serie...</p>
+    </div>
+
+    <div class="error-state" id="error-state" hidden>
+      <span class="error-icon">⚠️</span>
+      <p id="error-msg">Algo salió mal.</p>
+    </div>
+  </main>
+
+  <script type="module" src="./JS/index.js"></script>
+</body>
+</html>
